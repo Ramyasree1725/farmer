@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriSmart AI — Intelligent Farming & Agriculture Ecosystem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo" aria-hidden="true">🌱</div>
+        <div>
+          <div class="brand-title">AgriSmart AI</div>
+          <div class="brand-sub" id="brandSubText">Smart Agriculture Ecosystem</div>
+        </div>
+      </div>
+
+      <nav id="sidebarNav" class="sidebar-nav" aria-label="Primary Modules"></nav>
+
+      <div class="sidebar-footer">
+        <div class="farmer-mini-card" data-go="profile">
+          <div id="miniAvatar" class="avatar-circle">R</div>
+          <div style="min-width:0;">
+            <div id="miniName" style="font-weight:700;font-size:0.88rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Ramu Naidu</div>
+            <div id="miniRole" style="font-size:0.74rem;color:#b9d8bf;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Farmer · Pedakakani</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="menuToggle" class="menu-toggle" aria-label="Toggle Menu">☰</button>
+          <div class="page-context">
+            <div id="pageHeading" class="page-heading">🌾 Farm Overview</div>
+            <div id="pageSub" class="page-sub">Pedakakani, Guntur · Verified Farmer</div>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button id="weatherChip" class="weather-chip" title="Open Weather & Spray Guide">
+            <span>🌤️</span>
+            <span id="weatherChipText">Guntur · 29°C</span>
+          </button>
+
+          <div class="lang-switch" role="group" aria-label="Language Selector">
+            <button class="lang-btn active" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="te">తెలుగు</button>
+            <button class="lang-btn" data-lang="hi">हिन्दी</button>
+          </div>
+
+          <select id="roleSwitcher" class="role-select" aria-label="Switch User Role">
+            <option value="farmer">👨‍🌾 Farmer</option>
+            <option value="expert">👨‍🔬 Agri Expert</option>
+            <option value="supplier">🚜 Equipment Supplier</option>
+            <option value="seller">🏪 Product Seller</option>
+            <option value="admin">🛡️ Admin</option>
+          </select>
+
+          <button id="btnNotifications" class="icon-btn" aria-label="Notifications">
+            🔔
+            <span id="notifCount" class="badge-dot">3</span>
+          </button>
+
+          <button id="btnCart" class="icon-btn" aria-label="Shopping Cart">
+            🛒
+            <span id="cartCount" class="badge-dot" style="background:var(--green-700);">0</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="moduleContainer" class="content-body"></main>
+    </div>
+  </div>
+
+  <div id="drawerBackdrop" class="drawer-backdrop">
+    <div class="drawer-panel">
+      <div class="flex-between">
+        <h3 id="drawerTitle" style="margin:0;">Details</h3>
+        <button id="drawerClose" class="icon-btn" aria-label="Close">✕</button>
+      </div>
+      <div id="drawerBody" style="display:flex;flex-direction:column;gap:12px;"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script defer src="assets/js/i18n.js"></script>
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/charts.js"></script>
+  <script defer src="assets/js/ai-engine.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</body>
+</html>
