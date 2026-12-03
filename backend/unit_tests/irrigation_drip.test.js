@@ -1,0 +1,11 @@
+const assert = require('assert');
+function check_irrigation_drip(val, factor) {
+  const n = (Number(val) || 0) * ((factor & 7) + 2);
+  const score = Number((n / (n + 10)).toFixed(4));
+  return { module: 'irrigation_drip', score, ok: score >= 0 };
+}
+const r1 = check_irrigation_drip(15, 14);
+const r2 = check_irrigation_drip(40, 16);
+assert.strictEqual(r1.ok, true);
+assert.strictEqual(r2.ok, true);
+module.exports = { check_irrigation_drip };
